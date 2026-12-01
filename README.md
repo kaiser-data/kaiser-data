@@ -8,9 +8,9 @@
 
 <br/>
 
-| 🏆 **7 wins · 14 podiums** | 🦊 **Awesome MCP Servers** | 🔬 **Top 10% · twice** | 💰 **Grant winner** |
+| 🏆 **7 wins · 14 podiums** | 🦊 **Awesome MCP Servers** | 🔬 **Top 10% · twice** | 💰 **Grant winner · twice** |
 |:--:|:--:|:--:|:--:|
-| hackathons 2025–2026 · **16 top finishes** | kitsune-mcp listed · ~2.8k downloads/mo | Apart Research sprints, 390+ and 230+ projects | mloda open-source plugin grant |
+| hackathons 2025–2026 · **16 top finishes** | kitsune-mcp listed · ~6k downloads/mo | Apart Research sprints, 390+ and 230+ projects | mloda Call for Plugins, Sept + Nov 2026 |
 
 <a href="https://www.martin-kaiser-ai.de">
   <img src="https://img.shields.io/badge/Portfolio-00FF88?style=for-the-badge&logo=googlechrome&logoColor=0d1117&labelColor=0d1117" alt="Portfolio website" />
@@ -24,7 +24,6 @@
 <a href="mailto:martinkaiser.bln@gmail.com">
   <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" />
 </a>
-<img src="https://img.shields.io/badge/Open_to_Collabs-00FF88?style=for-the-badge&logo=handshake&logoColor=0d1117&labelColor=0d1117" alt="Open to collaborations" />
 
 **🎯 Open to:** hackathon teams · open-source collabs on agents & LLM tooling — Berlin or remote
 
@@ -45,13 +44,14 @@ Your agent edits an MCP tool, calls `reload("dev")` and tests the fix in the sam
 [![npm downloads](https://img.shields.io/npm/dm/kitsune-mcp?style=flat-square&label=npm&color=cb3837)](https://www.npmjs.com/package/kitsune-mcp)
 [![Stars](https://img.shields.io/github/stars/kaiser-data/kitsune-mcp?style=flat-square&color=00ff88&labelColor=0d1117)](https://github.com/kaiser-data/kitsune-mcp)
 
-<sub>Merged into [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) (97k★, Oct 2026) · v0.22, 270+ commits, CI + coverage · `claude mcp add -s user kitsune -- uvx kitsune-mcp`</sub>
+<sub>Merged into [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) (98k★, Oct 2026) · v0.27, 410+ commits, CI + coverage · `claude mcp add -s user kitsune -- uvx kitsune-mcp`</sub>
 
 | Tool | What it does |
 |:--|:--|
+| [`mloda-community-german-ledger`](https://pypi.org/project/mloda-community-german-ledger/) [![PyPI downloads](https://img.shields.io/pypi/dm/mloda-community-german-ledger?style=flat-square&label=PyPI&color=3775A9)](https://pypi.org/project/mloda-community-german-ledger/) | Totals from German GDPdU and DATEV audit exports that name the rows they came from, or refuse to give one. Merged into the official [mloda-registry](https://github.com/mloda-ai/mloda-registry/pull/1151). 💰 Won mloda's Call for Plugins twice; the round-2 [eForms branch](https://github.com/kaiser-data/mloda-eforms-spike) (EU public tenders, every answer traced to its field) ships Dec 2026 |
 | [`free-llm-proxy-router`](https://github.com/kaiser-data/free-llm-proxy-router) | One Go binary turns every free LLM tier (Groq, Gemini, OpenRouter, Cerebras, GitHub Models…) into a single OpenAI-compatible endpoint with automatic fallback |
 | [`claude-code-langfuse-tracing`](https://github.com/kaiser-data/claude-code-langfuse-tracing) | A Stop hook replays Claude Code transcripts into Langfuse as backdated, session-grouped traces with token and cost; fail-open, secret in the macOS Keychain |
-| [**Astrolab**](https://github.com/kaiser-data/star-astrolab) · [▶ Live](https://star-astrolab.vercel.app) | Your GitHub stars as a decision tool: **2,400+ starred repos** in a 3D knowledge graph (39 communities), health and lifecycle scores, and **29 landscape reports** that answer *"which tool should I use for X?"*. Built offline, no LLM in the hot path, refreshed weekly |
+| [**Astrolab**](https://github.com/kaiser-data/star-astrolab) · [▶ Live](https://star-astrolab.vercel.app) | Your GitHub stars as a decision tool: **2,800+ starred repos** in a 3D knowledge graph (48 communities), health and lifecycle scores, and **29 landscape reports** that answer *"which tool should I use for X?"*. Built offline, no LLM in the hot path, refreshed weekly |
 
 <br/>
 
@@ -66,8 +66,6 @@ Your agent edits an MCP tool, calls `reload("dev")` and tests the fix in the sam
 | 🔬 | **[How Price-Aware Are AI Agents?](https://github.com/kaiser-data/auditing-llm-pricing-agents)**<br/><sub>Top 10% of 390+ · Apart AI Collusion Sprint · Oct 2026</sub> | Legal price rules such as offer holds and fuel-price locks make a non-collusive agent look like it punishes rivals. An open-loop replay separates the market rule from the agent's policy, so collusion audits stop flagging the rule | [▶ Live](https://llm-pricing-audit.pages.dev) |
 | 🏅 | **GLiNER2 action classifier** *(private)*<br/><sub>Top 10% · Apart AI Incident Response Sprint · Sept 2026</sub> | A fine-tuned 307M encoder flags agent action commitments in **18 ms vs 520 ms** for a hosted Qwen baseline, catching 14 of 15 actions vs 10 — a high-recall tripwire for agent monitoring | |
 | 🎤 | **[Sayproof](https://github.com/kaiser-data/sayproof)**<br/><sub>Nebius × NVIDIA Global AI Hackathon · Sept 2026</sub> | Fact-check a talk before the audience does: every verdict quotes its source verbatim, or says "can't verify". Nemotron 120B + Tavily | [▶ Live](https://sayproof.vercel.app) |
-
-<sub>More live: [fraudmind](https://fraudmind.netlify.app) — fraud hunting over GDPdU audit dossiers, 22 rule families · [Soteria on Monad](https://soteria-monad-rho.vercel.app) — incident receipts on chain</sub>
 
 <br/>
 
@@ -100,7 +98,8 @@ Your agent edits an MCP tool, calls `reload("dev")` and tests the fix in the sam
 |:--|:--|:--|
 | 🏅 **Top 10%** of 390+ | **[Apart](https://apartresearch.com) AI Collusion Sprint** · Markets & collusion + Detection & audit · Oct 2026 | *[How Price-Aware Are AI Agents? Rival Cuts and Legal Rules](https://github.com/kaiser-data/auditing-llm-pricing-agents)* — legal price rules mimic the punish-and-recover pattern collusion audits look for |
 | 🏅 **Top 10%** of 230+ | **[Apart](https://apartresearch.com) AI Incident Response Sprint** · Containment · Sept 2026 | *GLiNER2 as a fast action classifier for agent monitoring* *(private)* |
-| 💰 **Grant winner** | **[mloda](https://mloda.ai) monthly plugin grant** · Sept 2026 | *mloda-gdpdu-provenance* *(private)* — a total that names its rows, or no total |
+| 💰 **Grant winner** | **[mloda](https://mloda.ai) Call for Plugins** · round 2, "Build a branch of mloda" · Nov 2026 | *[eForms branch](https://github.com/kaiser-data/mloda-eforms-spike)* — EU public tenders from TED, every answer traced to its field in the notice · ships Dec 2026 |
+| 💰 **Grant winner** | **[mloda](https://mloda.ai) Call for Plugins** · round 1 · Sept 2026 | *[German Ledger](https://pypi.org/project/mloda-community-german-ledger/)* — merged into [mloda-registry](https://github.com/mloda-ai/mloda-registry/pull/1151), on PyPI |
 | 📝 Submitted | **Apart Digital Minds Sprint** · Aug 2026 | *[Coherence Without Content](https://github.com/kaiser-data/do_models_have_minds)* — a missing content control for preference-coherence metrics |
 | 📝 Submitted | **Apart Secret Loyalties Hackathon** · Berlin, July 2026 | *[secret-localities-strategies](https://github.com/kaiser-data/secret-localities-strategies)* — activation forensics for hidden loyalties |
 
@@ -124,11 +123,11 @@ Your agent edits an MCP tool, calls `reload("dev")` and tests the fix in the sam
 
 ## 🗂️ More projects
 
-<sub>A slice of 195 repos (132 public).</sub>
+<sub>A slice of 203 repos (139 public).</sub>
 
 **🧩 Agents & LLM apps**
-- [`Soteria`](https://github.com/kaiser-data/Soteria) — 🥉 federated multi-party incident response on Flower; parties answer with traffic lights, never raw values; two-key human approval, chained receipts
-- [`fraudmind`](https://github.com/kaiser-data/fraudmind) — deterministic fraud hunting over GDPdU audit dossiers; 22 rule families + Cognee graph, "no number without a source"
+- [`Soteria`](https://github.com/kaiser-data/Soteria) — 🥉 federated multi-party incident response on Flower; parties answer with traffic lights, never raw values; two-key human approval, chained receipts · [▶ Live on Monad](https://soteria-monad-rho.vercel.app)
+- [`fraudmind`](https://github.com/kaiser-data/fraudmind) — deterministic fraud hunting over GDPdU audit dossiers; 22 rule families + Cognee graph, "no number without a source" · [▶ Live](https://fraudmind.netlify.app)
 - [`AngebotsBot`](https://github.com/kaiser-data/AngebotsBot) — AI deal scanner: kaufda.de + Qwen VL 32B + Supabase + LangGraph + Telegram
 - [`carlover`](https://github.com/kaiser-data/carlover) · [`multi-agent-research`](https://github.com/kaiser-data/multi-agent-research) — LangGraph multi-agent assistants
 
@@ -177,7 +176,6 @@ Numbers from my own [Langfuse tracing](https://github.com/kaiser-data/claude-cod
 
 </div>
 
-- 🦊 [`kitsune-mcp`](https://github.com/kaiser-data/kitsune-mcp) and 🔭 [`claude-code-langfuse-tracing`](https://github.com/kaiser-data/claude-code-langfuse-tracing) — see [Open source in use](#-open-source-in-use)
 - 📡 [`claude-A2A-Comm`](https://github.com/kaiser-data/claude-A2A-Comm) — A2A-protocol messaging between Claude Code sessions, local or over a Pi/VPS hub
 - 🧰 [`kogitsune`](https://github.com/kaiser-data/kogitsune) — my session launcher: starts each project with a lean kit of skills and plugins, so sessions spend fewer tokens
 
@@ -223,8 +221,8 @@ Numbers from my own [Langfuse tracing](https://github.com/kaiser-data/claude-cod
 <!-- Reliable badges (always render) -->
 <img src="https://komarev.com/ghpvc/?username=kaiser-data&label=Profile+views&color=00ff88&style=for-the-badge&labelColor=0d1117" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/kaiser-data?style=for-the-badge&logo=github&label=Followers&color=00ff88&labelColor=0d1117" alt="Followers" />
-<img src="https://img.shields.io/badge/Public_Repos-132-00ff88?style=for-the-badge&logo=github&labelColor=0d1117" alt="132 public repos" />
-<img src="https://img.shields.io/badge/Contributions_(12mo)-3,800+_·_top_1%25-00ff88?style=for-the-badge&logo=github&labelColor=0d1117" alt="3,800+ contributions in the last 12 months, top 1% of GitHub accounts" />
+<img src="https://img.shields.io/badge/Public_Repos-139-00ff88?style=for-the-badge&logo=github&labelColor=0d1117" alt="139 public repos" />
+<img src="https://img.shields.io/badge/Contributions_(12mo)-4,200+_·_top_1%25-00ff88?style=for-the-badge&logo=github&labelColor=0d1117" alt="4,200+ contributions in the last 12 months, top 1% of GitHub accounts" />
 
 <br/><br/>
 
@@ -265,7 +263,7 @@ The rank uses the formula from [github-readme-stats](https://github.com/anuragha
 
 Levels by percentile: **S** ≤ 1 · **A+** ≤ 12.5 · **A** ≤ 25 · **A-** ≤ 37.5 · **B+** ≤ 50 · **B** ≤ 62.5 · **B-** ≤ 75 · **C+** ≤ 87.5 · **C** otherwise.
 
-**What the letter does not measure:** its "percentile" compares inputs against fixed medians, not against real users, and stars carry a third of the weight, so activity alone tops out around A-. For a measured comparison, 400 random GitHub accounts were sampled (Nov 2026): none had as many contributions in the last 12 months as this profile, which puts it in the **top 1 %** at 95 % confidence.
+**What the letter does not measure:** its "percentile" compares inputs against fixed medians, not against real users, and stars carry a third of the weight, so the letter follows stars more than activity. For a measured comparison, 400 random GitHub accounts were sampled (Nov 2026): none had as many contributions in the last 12 months as this profile, which puts it in the **top 1 %** at 95 % confidence.
 
 </details>
 

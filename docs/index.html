@@ -113,7 +113,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-off
       <li><b>PhD</b> Physics</li>
       <li><b>3+ years</b> shipping LLM systems</li>
       <li><b>7 wins · 14 podiums</b> at hackathons, 2025–2026</li>
-      <li><b>mloda</b> open-source plugin grant</li>
+      <li><b>mloda</b> open-source plugin grant, won twice (Sept and Nov 2026)</li>
       <li><b>Top 10% twice</b> at Apart Research sprints (390+ and 230+ projects)</li>
     </ul>
     <div class="cta">
@@ -188,7 +188,8 @@ const PROJECTS = [
   {t:"reaction-dynamics", ctx:"1st place · Cognee × Qdrant Hack Night", tags:["win","live","agents"], d:"Team-behaviour analytics from live Slack reaction timing: KS-test classifier plus a Cognee/Qdrant knowledge graph. Solo entry.", proof:"1st place, solo", code:"https://github.com/kaiser-data/reaction-dynamics", live:"https://reaction-dynamics-berlin.netlify.app"},
   {t:"Soteria", ctx:"3rd place · Collaborative Agent Hackathon, Flower Labs", tags:["win","agents"], d:"Federated multi-party incident response. Parties answer with traffic lights, never raw values; two-key human approval, chained receipts.", proof:"3rd place", code:"https://github.com/kaiser-data/Soteria", live:"https://soteria-monad-rho.vercel.app"},
   {t:"fraudmind", ctx:"GDPdU audit dossiers", tags:["live","agents","eval"], d:"Deterministic fraud hunting with 22 rule families, cross-checked against a Cognee knowledge graph, with constrained AI explanations.", proof:"no number without a source", code:"https://github.com/kaiser-data/fraudmind", live:"https://fraudmind.netlify.app"},
-  {t:"mloda-gdpdu-provenance", ctx:"mloda plugin grant · Sept 2026", tags:["win","oss"], d:"Provenance-carrying aggregation: a total that names its rows, or no total. Follow-up proposed to the official mloda registry.", proof:"grant winner", code:"https://github.com/mloda-ai/mloda-registry/pulls?q=author%3Akaiser-data"},
+  {t:"mloda eForms branch", ctx:"mloda Call for Plugins, round 2 · Nov 2026", tags:["win","oss"], d:"EU public tenders from TED eForms, traced to the field: an XML reader, lots with corrections applied, and open lots and totals that cite every value they use or refuse to answer. Ships to mloda-registry in Dec 2026.", proof:"grant winner", code:"https://github.com/kaiser-data/mloda-eforms-spike"},
+  {t:"German Ledger", ctx:"mloda Call for Plugins, round 1 · Sept 2026", tags:["win","oss"], d:"Cited, admissible totals from GDPdU and DATEV exports: a total that names its rows, or no total. Merged into mloda-registry and published on PyPI as mloda-community-german-ledger.", proof:"grant winner", code:"https://github.com/mloda-ai/mloda-registry/pull/1151"},
   {t:"GLiNER2 action classifier", ctx:"Top 10% · Apart AI Incident Response Sprint", tags:["win","research","eval"], d:"A fine-tuned 307M encoder flags agent action commitments in 18 ms median vs 520 ms for a hosted Qwen baseline, catching 14 of 15 actions vs 10 on a 30-message dev set. Errors came at near-certain confidence, so it works as a tripwire, not a router.", proof:"top 10% of 230+ projects"},
   {t:"Coherence Without Content", ctx:"Apart Research · Digital Minds Sprint", tags:["research","eval"], d:"Replace every outcome in a values benchmark with an invented word and the coherence score barely moves: a missing control for LLM preference metrics.", proof:"negative control", code:"https://github.com/kaiser-data/do_models_have_minds"},
   {t:"kitsune-mcp", ctx:"Claude Code tooling", tags:["oss","agents"], d:"MCP hub that shapeshift()s into servers from a 10,000+ catalogue at runtime: one entry point, no restarts.", proof:"one entry point", code:"https://github.com/kaiser-data/kitsune-mcp"},
@@ -203,6 +204,8 @@ const AWARDS = [
   ["1st","Agentic FinAI Hackathon, Berlin","2026 · Dify Open Track"],
   ["Track win","AI Agents Hackathon, Berlin","2026 · Blockchain for Good Alliance bonus track"],
   ["2nd","Stripe × Supabase Hack, Berlin","2026 · Friends with Benefits"],
+  ["Grant","mloda Call for Plugins, round 2","2026 · eForms branch, EU public tenders"],
+  ["Grant","mloda Call for Plugins, round 1","2026 · German Ledger"],
   ["Top 10%","Apart AI Collusion Sprint","2026 · 390+ projects · How Price-Aware Are AI Agents?"],
   ["Top 10%","Apart AI Incident Response Sprint","2026 · 230+ projects · GLiNER2 action classifier"],
   ["2nd","AI Builders Open Claw Hackathon","2026"],
