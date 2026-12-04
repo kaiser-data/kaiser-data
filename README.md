@@ -55,17 +55,27 @@ Your agent edits an MCP tool, calls `reload("dev")` and tests the fix in the sam
 
 <br/>
 
-## ⭐ Highlights
+## ⭐ Recent highlights
 
 | | Project | Why it matters | |
 |:--|:--|:--|:--|
 | 🥉 | **[Dream Orchestra](https://github.com/kaiser-data/Dream-Orchestra)**<br/><sub>3rd · Dream Labs track · Robotics × AI HackLab Berlin · Nov 2026</sub> | Robot cells drawn as workflows (skills, machine steps, sensors, error paths) and run in MuJoCo. A Dream-1 fine-tune lifts cell success from **6/40 to 14–17/40** across three trainings but forgets an outside skill (6/20 → 0/20), so the app decides per task which checkpoint may run | [▶ Live](https://dream-orchestra.vercel.app) · [results](https://cell-finetune-results.martinkaiser-bln.workers.dev) |
 | 🥈 | **[Friends with Benefits](https://github.com/kaiser-data/friends-with-benefits)**<br/><sub>2nd · Stripe × Supabase Hack Berlin · Oct 2026</sub> | One sentence from a shop owner becomes a booking page with an ambassador crew. Rewards fire only on a real Stripe payment, so fake sign-ups farm nothing | [▶ Live](https://www.friends-with-benefits.quest) |
-| 🥇 | **[reaction-dynamics](https://github.com/kaiser-data/reaction-dynamics)**<br/><sub>1st · Cognee × Qdrant Hack Night · solo</sub> | Team-behavior analytics from Slack reaction timing: KS-test classifier + Cognee/Qdrant knowledge graph | [▶ Live](https://reaction-dynamics-berlin.netlify.app) · [graph](https://reaction-dynamics-berlin.netlify.app/graph.html) |
-| 🇨🇭 | **[Büchli](https://github.com/kaiser-data/hack-apertus-booklet-nli)**<br/><sub>Hack Apertus 2026 · Track 2A · Oct 2026</sub> | Checks campaign claims against the Swiss voting booklet in DE/FR/IT with Apertus 70B. **0.930 macro-F1** on 976 claims from 14 unseen vote dates, at **1/9 the tokens** of whole-booklet prompting | |
 | 🔬 | **[How Price-Aware Are AI Agents?](https://github.com/kaiser-data/auditing-llm-pricing-agents)**<br/><sub>Top 10% of 390+ · Apart AI Collusion Sprint · Oct 2026</sub> | Legal price rules such as offer holds and fuel-price locks make a non-collusive agent look like it punishes rivals. An open-loop replay separates the market rule from the agent's policy, so collusion audits stop flagging the rule | [▶ Live](https://llm-pricing-audit.pages.dev) |
+
+<details>
+<summary><b>🏅 All-time highlights</b> — 1st place solo · Top 10% at Apart · 0.930 macro-F1 · Sayproof</summary>
+
+<br/>
+
+| | Project | Why it matters | |
+|:--|:--|:--|:--|
+| 🥇 | **[reaction-dynamics](https://github.com/kaiser-data/reaction-dynamics)**<br/><sub>1st · Cognee × Qdrant Hack Night · solo</sub> | Team-behavior analytics from Slack reaction timing: KS-test classifier + Cognee/Qdrant knowledge graph | [▶ Live](https://reaction-dynamics-berlin.netlify.app) · [graph](https://reaction-dynamics-berlin.netlify.app/graph.html) |
 | 🏅 | **GLiNER2 action classifier** *(private)*<br/><sub>Top 10% · Apart AI Incident Response Sprint · Sept 2026</sub> | A fine-tuned 307M encoder flags agent action commitments in **18 ms vs 520 ms** for a hosted Qwen baseline, catching 14 of 15 actions vs 10 — a high-recall tripwire for agent monitoring | |
+| 🇨🇭 | **[Büchli](https://github.com/kaiser-data/hack-apertus-booklet-nli)**<br/><sub>Hack Apertus 2026 · Track 2A · Oct 2026</sub> | Checks campaign claims against the Swiss voting booklet in DE/FR/IT with Apertus 70B. **0.930 macro-F1** on 976 claims from 14 unseen vote dates, at **1/9 the tokens** of whole-booklet prompting | |
 | 🎤 | **[Sayproof](https://github.com/kaiser-data/sayproof)**<br/><sub>Nebius × NVIDIA Global AI Hackathon · Sept 2026</sub> | Fact-check a talk before the audience does: every verdict quotes its source verbatim, or says "can't verify". Nemotron 120B + Tavily | [▶ Live](https://sayproof.vercel.app) |
+
+</details>
 
 <br/>
 
@@ -77,7 +87,10 @@ Your agent edits an MCP tool, calls `reload("dev")` and tests the fix in the sam
 
 </div>
 
-### 2026 — 3 wins · 8 podiums · 10 top finishes
+<details>
+<summary><b>🗓️ 2026 — 3 wins · 8 podiums · 10 top finishes</b></summary>
+
+<br/>
 
 | Result | Event | Project / Track |
 |:--|:--|:--|
@@ -92,7 +105,12 @@ Your agent edits an MCP tool, calls `reload("dev")` and tests the fix in the sam
 | 🏅 **Runner-up · 4th place** | **Superchat × Needle AI Builder Event** | Salesbot |
 | 🏅 **Top-7 finalist** | **Cognee AI-Memory Hackathon** | Finals |
 
-### Research & grants
+</details>
+
+<details>
+<summary><b>🔬 Research & grants — 2× Top 10% · 2× grant winner</b></summary>
+
+<br/>
 
 | Result | Programme | Project |
 |:--|:--|:--|
@@ -103,8 +121,10 @@ Your agent edits an MCP tool, calls `reload("dev")` and tests the fix in the sam
 | 📝 Submitted | **Apart Digital Minds Sprint** · Aug 2026 | *[Coherence Without Content](https://github.com/kaiser-data/do_models_have_minds)* — a missing content control for preference-coherence metrics |
 | 📝 Submitted | **Apart Secret Loyalties Hackathon** · Berlin, July 2026 | *[secret-localities-strategies](https://github.com/kaiser-data/secret-localities-strategies)* — activation forensics for hidden loyalties |
 
+</details>
+
 <details>
-<summary><b>2025 — 4 wins · 6 podiums</b> <sub>(click to expand)</sub></summary>
+<summary><b>🗓️ 2025 — 4 wins · 6 podiums</b></summary>
 
 <br/>
 
@@ -123,7 +143,10 @@ Your agent edits an MCP tool, calls `reload("dev")` and tests the fix in the sam
 
 ## 🗂️ More projects
 
-<sub>A slice of 203 repos (139 public).</sub>
+<details>
+<summary><b>🧩 Agents · ⚡ Edge AI · 📊 ML · 🔁 Automation — 15 more repos</b> <sub>(a slice of 203, 139 public)</sub></summary>
+
+<br/>
 
 **🧩 Agents & LLM apps**
 - [`Soteria`](https://github.com/kaiser-data/Soteria) — 🥉 federated multi-party incident response on Flower; parties answer with traffic lights, never raw values; two-key human approval, chained receipts · [▶ Live on Monad](https://soteria-monad-rho.vercel.app)
@@ -135,11 +158,6 @@ Your agent edits an MCP tool, calls `reload("dev")` and tests the fix in the sam
 - [`jetson-headless-inference`](https://github.com/kaiser-data/jetson-headless-inference) — Jetson Orin 8GB headless AI API with model switching & power management
 - `comm-buddy` *(private)* — local-first meeting analysis: whisperX + pyannote + Ollama across Mac + Jetson over Tailscale
 - [`mac-ram-manager`](https://github.com/kaiser-data/mac-ram-manager) · [`cleandrive`](https://github.com/kaiser-data/agent-cleandrive) — zero-dependency macOS system tools
-
-<details>
-<summary><b>📊 ML & benchmarking · 🔁 Automation & infra</b> <sub>(click to expand)</sub></summary>
-
-<br/>
 
 **📊 ML & benchmarking**
 - [`featherless-bench`](https://github.com/kaiser-data/featherless-bench) — systematic LLM benchmarking + DeepEval; Pareto frontier, Vision Arena, 19 text models
@@ -157,7 +175,12 @@ Your agent edits an MCP tool, calls `reload("dev")` and tests the fix in the sam
 
 ## 🤖 How I work with Claude Code
 
-Claude Code is my daily driver. Each layer below does one job, and I measure the result instead of guessing:
+Claude Code is my daily driver: superpowers for process, ECC for code quality, claude-mem for memory, and 32 public skills of my own, measured with my own Langfuse tracing.
+
+<details>
+<summary><b>The layers, the numbers and my tooling</b></summary>
+
+<br/>
 
 | Layer | What it does in my sessions |
 |:--|:--|
@@ -179,9 +202,16 @@ Numbers from my own [Langfuse tracing](https://github.com/kaiser-data/claude-cod
 - 📡 [`claude-A2A-Comm`](https://github.com/kaiser-data/claude-A2A-Comm) — A2A-protocol messaging between Claude Code sessions, local or over a Pi/VPS hub
 - 🧰 [`kogitsune`](https://github.com/kaiser-data/kogitsune) — my session launcher: starts each project with a lean kit of skills and plugins, so sessions spend fewer tokens
 
+</details>
+
 <br/>
 
 ## 💡 Tech stack
+
+<details>
+<summary><b>Python · TypeScript · Go · LangGraph · Claude · MCP · PyTorch · Supabase · Docker · AWS</b> <sub>+ 11 more</sub></summary>
+
+<br/>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -204,6 +234,8 @@ Numbers from my own [Langfuse tracing](https://github.com/kaiser-data/claude-cod
 ![NVIDIA Jetson](https://img.shields.io/badge/Jetson_Orin-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
 ![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=for-the-badge&logo=tailscale&logoColor=white)
+
+</details>
 
 <br/>
 
@@ -246,7 +278,7 @@ Numbers from my own [Langfuse tracing](https://github.com/kaiser-data/claude-cod
 <p align="center"><sub>Hover every day and drag the inputs to see how the rank responds: <b><a href="https://kaiser-data.github.io/kaiser-data/">interactive version</a></b></sub></p>
 
 <details>
-<summary><b>How the rank is computed</b> <sub>(click to expand)</sub></summary>
+<summary><b>How the rank is computed</b></summary>
 
 <br/>
 
