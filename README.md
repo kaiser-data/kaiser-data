@@ -59,7 +59,7 @@ Your agent edits an MCP tool, calls `reload("dev")` and tests the fix in the sam
 
 | | Project | Why it matters | |
 |:--|:--|:--|:--|
-| 🏆 | **[Diarium](https://github.com/kaiser-data/diarium-designx)**<br/><sub>Best Design · XDESIGN Hackathon · CODE University Berlin · Dec 2026</sub> | A diary you speak instead of type: every week becomes a 3D book with handwritten pages, taped photos and tickets, read back on tape in ElevenLabs voices. Page turns are computed every frame in three.js, nothing is a canned animation. Picked from the 9 teams that pitched | [▶ Live](https://diarium-61d.pages.dev) |
+| 🏆 | **[Diarium](https://github.com/kaiser-data/diarium-designx)**<br/><sub>Best Design · XDESIGN Hackathon · CODE University Berlin · Dec 2026</sub> | A diary you speak instead of type: every week becomes a 3D book with handwritten pages, taped photos and tickets, read back on tape in ElevenLabs voices. Page turns are computed every frame in three.js, nothing is a canned animation. Picked from the 9 teams that pitched. Team: [Filip Hlavsa](https://github.com/FilipHlavsa), [Sarib Samdani](https://www.linkedin.com/in/sarib-samdani/), [Oscar Grillborzer](https://www.linkedin.com/in/oscar-grillborzer/) | [▶ Live](https://diarium-61d.pages.dev) |
 | 🥉 | **[Dream Orchestra](https://github.com/kaiser-data/Dream-Orchestra)**<br/><sub>3rd · Dream Labs track · Robotics × AI HackLab Berlin · Nov 2026</sub> | Robot cells drawn as workflows (skills, machine steps, sensors, error paths) and run in MuJoCo. A Dream-1 fine-tune lifts cell success from **6/40 to 14–17/40** across three trainings but forgets an outside skill (6/20 → 0/20), so the app decides per task which checkpoint may run | [▶ Live](https://dream-orchestra.vercel.app) · [results](https://cell-finetune-results.martinkaiser-bln.workers.dev) |
 | 🥈 | **[Friends with Benefits](https://github.com/kaiser-data/friends-with-benefits)**<br/><sub>2nd · Stripe × Supabase Hack Berlin · Oct 2026</sub> | One sentence from a shop owner becomes a booking page with an ambassador crew. Rewards fire only on a real Stripe payment, so fake sign-ups farm nothing | [▶ Live](https://www.friends-with-benefits.quest) |
 
@@ -98,7 +98,7 @@ Your agent edits an MCP tool, calls `reload("dev")` and tests the fix in the sam
 | 🥇 **1st place** | **[Cognee × Qdrant Hack Night](https://luma.com/cognee-m078)** · Berlin | *[reaction-dynamics](https://github.com/kaiser-data/reaction-dynamics)* — solo entry |
 | 🥇 **1st place** | **Agentic FinAI Hackathon** · Berlin | Dify Open Track |
 | 🏆 **Track winner** | **AI Agents Hackathon** · Berlin | Blockchain for Good Alliance Bonus Track |
-| 🏆 **Best Design** | **[XDESIGN Hackathon](https://luma.com/0fef433p)** · CODE University, Berlin | *[Diarium](https://github.com/kaiser-data/diarium-designx)* — design award, from the 9 teams that pitched |
+| 🏆 **Best Design** | **[XDESIGN Hackathon](https://luma.com/0fef433p)** · CODE University, Berlin | *[Diarium](https://github.com/kaiser-data/diarium-designx)* — design award, from the 9 teams that pitched · with Filip Hlavsa, Sarib Samdani and Oscar Grillborzer |
 | 🥈 **2nd place** | **Stripe × Supabase Hack: AI Payments for the Real Economy** · Berlin | *[Friends with Benefits](https://github.com/kaiser-data/friends-with-benefits)* |
 | 🥈 **2nd place** | **AI Builders Open Claw Hackathon** | Open Claw |
 | 🥉 **3rd place** | **[Robotics × AI HackLab #2](https://luma.com/h0mcaqio)** · CIC Berlin | *[Dream Orchestra](https://github.com/kaiser-data/Dream-Orchestra)* — Dream Labs track |
