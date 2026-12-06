@@ -8,9 +8,9 @@
 
 <br/>
 
-| 🏆 **7 wins · 14 podiums** | 🦊 **Awesome MCP Servers** | 🔬 **Top 10% · twice** | 💰 **Grant winner · twice** |
+| 🏆 **8 wins · 15 podiums** | 🦊 **Awesome MCP Servers** | 🔬 **Top 10% · twice** | 💰 **Grant winner · twice** |
 |:--:|:--:|:--:|:--:|
-| hackathons 2025–2026 · **16 top finishes** | kitsune-mcp listed · ~6k downloads/mo | Apart Research sprints, 390+ and 230+ projects | mloda Call for Plugins, Sept + Nov 2026 |
+| hackathons 2025–2026 · **17 top finishes** | kitsune-mcp listed · ~6k downloads/mo | Apart Research sprints, 390+ and 230+ projects | mloda Call for Plugins, Sept + Nov 2026 |
 
 <a href="https://www.martin-kaiser-ai.de">
   <img src="https://img.shields.io/badge/Portfolio-00FF88?style=for-the-badge&logo=googlechrome&logoColor=0d1117&labelColor=0d1117" alt="Portfolio website" />
@@ -59,17 +59,18 @@ Your agent edits an MCP tool, calls `reload("dev")` and tests the fix in the sam
 
 | | Project | Why it matters | |
 |:--|:--|:--|:--|
+| 🏆 | **[Diarium](https://github.com/kaiser-data/diarium-designx)**<br/><sub>Best Design · XDESIGN Hackathon · CODE University Berlin · Dec 2026</sub> | A diary you speak instead of type: every week becomes a 3D book with handwritten pages, taped photos and tickets, read back on tape in ElevenLabs voices. Page turns are computed every frame in three.js, nothing is a canned animation. Picked from the 9 teams that pitched | [▶ Live](https://diarium-61d.pages.dev) |
 | 🥉 | **[Dream Orchestra](https://github.com/kaiser-data/Dream-Orchestra)**<br/><sub>3rd · Dream Labs track · Robotics × AI HackLab Berlin · Nov 2026</sub> | Robot cells drawn as workflows (skills, machine steps, sensors, error paths) and run in MuJoCo. A Dream-1 fine-tune lifts cell success from **6/40 to 14–17/40** across three trainings but forgets an outside skill (6/20 → 0/20), so the app decides per task which checkpoint may run | [▶ Live](https://dream-orchestra.vercel.app) · [results](https://cell-finetune-results.martinkaiser-bln.workers.dev) |
 | 🥈 | **[Friends with Benefits](https://github.com/kaiser-data/friends-with-benefits)**<br/><sub>2nd · Stripe × Supabase Hack Berlin · Oct 2026</sub> | One sentence from a shop owner becomes a booking page with an ambassador crew. Rewards fire only on a real Stripe payment, so fake sign-ups farm nothing | [▶ Live](https://www.friends-with-benefits.quest) |
-| 🔬 | **[How Price-Aware Are AI Agents?](https://github.com/kaiser-data/auditing-llm-pricing-agents)**<br/><sub>Top 10% of 390+ · Apart AI Collusion Sprint · Oct 2026</sub> | Legal price rules such as offer holds and fuel-price locks make a non-collusive agent look like it punishes rivals. An open-loop replay separates the market rule from the agent's policy, so collusion audits stop flagging the rule | [▶ Live](https://llm-pricing-audit.pages.dev) |
 
 <details>
-<summary><b>🏅 All-time highlights</b> — 1st place solo · Top 10% at Apart · 0.930 macro-F1 · Sayproof</summary>
+<summary><b>🏅 All-time highlights</b> — 1st place solo · Top 10% at Apart · twice · 0.930 macro-F1 · Sayproof</summary>
 
 <br/>
 
 | | Project | Why it matters | |
 |:--|:--|:--|:--|
+| 🔬 | **[How Price-Aware Are AI Agents?](https://github.com/kaiser-data/auditing-llm-pricing-agents)**<br/><sub>Top 10% of 390+ · Apart AI Collusion Sprint · Oct 2026</sub> | Legal price rules such as offer holds and fuel-price locks make a non-collusive agent look like it punishes rivals. An open-loop replay separates the market rule from the agent's policy, so collusion audits stop flagging the rule | [▶ Live](https://llm-pricing-audit.pages.dev) |
 | 🥇 | **[reaction-dynamics](https://github.com/kaiser-data/reaction-dynamics)**<br/><sub>1st · Cognee × Qdrant Hack Night · solo</sub> | Team-behavior analytics from Slack reaction timing: KS-test classifier + Cognee/Qdrant knowledge graph | [▶ Live](https://reaction-dynamics-berlin.netlify.app) · [graph](https://reaction-dynamics-berlin.netlify.app/graph.html) |
 | 🏅 | **GLiNER2 action classifier** *(private)*<br/><sub>Top 10% · Apart AI Incident Response Sprint · Sept 2026</sub> | A fine-tuned 307M encoder flags agent action commitments in **18 ms vs 520 ms** for a hosted Qwen baseline, catching 14 of 15 actions vs 10 — a high-recall tripwire for agent monitoring | |
 | 🇨🇭 | **[Büchli](https://github.com/kaiser-data/hack-apertus-booklet-nli)**<br/><sub>Hack Apertus 2026 · Track 2A · Oct 2026</sub> | Checks campaign claims against the Swiss voting booklet in DE/FR/IT with Apertus 70B. **0.930 macro-F1** on 976 claims from 14 unseen vote dates, at **1/9 the tokens** of whole-booklet prompting | |
@@ -83,12 +84,12 @@ Your agent edits an MCP tool, calls `reload("dev")` and tests the fix in the sam
 
 <div align="center">
 
-**7 wins · 14 podiums · 16 top finishes · 2025–2026**
+**8 wins · 15 podiums · 17 top finishes · 2025–2026**
 
 </div>
 
 <details>
-<summary><b>🗓️ 2026 — 3 wins · 8 podiums · 10 top finishes</b></summary>
+<summary><b>🗓️ 2026 — 4 wins · 9 podiums · 11 top finishes</b></summary>
 
 <br/>
 
@@ -97,6 +98,7 @@ Your agent edits an MCP tool, calls `reload("dev")` and tests the fix in the sam
 | 🥇 **1st place** | **[Cognee × Qdrant Hack Night](https://luma.com/cognee-m078)** · Berlin | *[reaction-dynamics](https://github.com/kaiser-data/reaction-dynamics)* — solo entry |
 | 🥇 **1st place** | **Agentic FinAI Hackathon** · Berlin | Dify Open Track |
 | 🏆 **Track winner** | **AI Agents Hackathon** · Berlin | Blockchain for Good Alliance Bonus Track |
+| 🏆 **Best Design** | **[XDESIGN Hackathon](https://luma.com/0fef433p)** · CODE University, Berlin | *[Diarium](https://github.com/kaiser-data/diarium-designx)* — design award, from the 9 teams that pitched |
 | 🥈 **2nd place** | **Stripe × Supabase Hack: AI Payments for the Real Economy** · Berlin | *[Friends with Benefits](https://github.com/kaiser-data/friends-with-benefits)* |
 | 🥈 **2nd place** | **AI Builders Open Claw Hackathon** | Open Claw |
 | 🥉 **3rd place** | **[Robotics × AI HackLab #2](https://luma.com/h0mcaqio)** · CIC Berlin | *[Dream Orchestra](https://github.com/kaiser-data/Dream-Orchestra)* — Dream Labs track |
