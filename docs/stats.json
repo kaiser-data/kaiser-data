@@ -1,24 +1,24 @@
 {
  "name": "Martin Kaiser",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "metrics": {
-  "commits": 2411,
+  "commits": 2413,
   "privateContribs": 1655,
-  "contributions": 4437,
+  "contributions": 4441,
   "issues": 62,
-  "mergedPRs": 240,
-  "prs": 261,
+  "mergedPRs": 242,
+  "prs": 263,
   "issuesAllTime": 62,
   "reviews": 3,
-  "starsAll": 82,
-  "mergedAllTime": 248,
+  "starsAll": 85,
+  "mergedAllTime": 250,
   "contributedTo": 20,
-  "followers": 156,
+  "followers": 155,
   "repos": 112,
-  "stars": 82,
-  "activeDays": 278,
+  "stars": 85,
+  "activeDays": 279,
   "longest": 68,
-  "last30": 763,
+  "last30": 728,
   "best": {
    "date": "2026-08-17",
    "contributionCount": 140
@@ -72,17 +72,17 @@
   "parts": [
    {
     "key": "Commits",
-    "detail": "2,411 · median 250",
-    "s": 0.9987501245958552,
+    "detail": "2,413 · median 250",
+    "s": 0.9987570361960196,
     "w": 2,
-    "pts": 1.9975002491917104
+    "pts": 1.9975140723920393
    },
    {
     "key": "Pull requests",
-    "detail": "261 · median 50",
-    "s": 0.9731698301113202,
+    "detail": "263 · median 50",
+    "s": 0.9739035025178635,
     "w": 3,
-    "pts": 2.9195094903339607
+    "pts": 2.9217105075535903
    },
    {
     "key": "Issues",
@@ -100,20 +100,20 @@
    },
    {
     "key": "Stars",
-    "detail": "82 · median 50",
-    "s": 0.6212121212121212,
+    "detail": "85 · median 50",
+    "s": 0.6296296296296295,
     "w": 4,
-    "pts": 2.484848484848485
+    "pts": 2.518518518518518
    },
    {
     "key": "Followers",
-    "detail": "156 · median 10",
-    "s": 0.9397590361445782,
+    "detail": "155 · median 10",
+    "s": 0.9393939393939394,
     "w": 1,
-    "pts": 0.9397590361445782
+    "pts": 0.9393939393939394
    }
   ],
-  "percentile": 18.25983780063766,
+  "percentile": 17.963839656143044,
   "total": 82,
   "letter": "A"
  },
@@ -1588,7 +1588,11 @@
   },
   {
    "date": "2026-12-09",
-   "contributionCount": 19
+   "contributionCount": 20
+  },
+  {
+   "date": "2026-12-10",
+   "contributionCount": 3
   }
  ]
 }
