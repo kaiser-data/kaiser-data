@@ -1,22 +1,22 @@
 {
  "name": "Martin Kaiser",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "metrics": {
-  "commits": 2415,
+  "commits": 2422,
   "privateContribs": 1655,
-  "contributions": 4448,
+  "contributions": 4459,
   "issues": 62,
-  "mergedPRs": 244,
-  "prs": 268,
+  "mergedPRs": 251,
+  "prs": 272,
   "issuesAllTime": 62,
   "reviews": 3,
-  "starsAll": 87,
-  "mergedAllTime": 252,
+  "starsAll": 89,
+  "mergedAllTime": 259,
   "contributedTo": 20,
-  "followers": 156,
+  "followers": 157,
   "repos": 112,
-  "stars": 87,
-  "activeDays": 280,
+  "stars": 89,
+  "activeDays": 281,
   "longest": 68,
   "last30": 733,
   "best": {
@@ -72,17 +72,17 @@
   "parts": [
    {
     "key": "Commits",
-    "detail": "2,415 · median 250",
-    "s": 0.9987639095762009,
+    "detail": "2,422 · median 250",
+    "s": 0.9987876684653065,
     "w": 2,
-    "pts": 1.9975278191524017
+    "pts": 1.997575336930613
    },
    {
     "key": "Pull requests",
-    "detail": "268 · median 50",
-    "s": 0.9756511068856094,
+    "detail": "272 · median 50",
+    "s": 0.9769645434798265,
     "w": 3,
-    "pts": 2.9269533206568283
+    "pts": 2.9308936304394795
    },
    {
     "key": "Issues",
@@ -100,20 +100,20 @@
    },
    {
     "key": "Stars",
-    "detail": "87 · median 50",
-    "s": 0.635036496350365,
+    "detail": "89 · median 50",
+    "s": 0.6402877697841726,
     "w": 4,
-    "pts": 2.54014598540146
+    "pts": 2.5611510791366903
    },
    {
     "key": "Followers",
-    "detail": "156 · median 10",
-    "s": 0.9397590361445782,
+    "detail": "157 · median 10",
+    "s": 0.9401197604790419,
     "w": 1,
-    "pts": 0.9397590361445782
+    "pts": 0.9401197604790419
    }
   ],
-  "percentile": 17.736763626999874,
+  "percentile": 17.52548324674522,
   "total": 82,
   "letter": "A"
  },
@@ -1597,6 +1597,10 @@
   {
    "date": "2026-12-11",
    "contributionCount": 5
+  },
+  {
+   "date": "2026-12-12",
+   "contributionCount": 11
   }
  ]
 }
