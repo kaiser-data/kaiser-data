@@ -1,24 +1,24 @@
 {
  "name": "Martin Kaiser",
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "metrics": {
-  "commits": 2422,
-  "privateContribs": 1655,
-  "contributions": 4459,
+  "commits": 2439,
+  "privateContribs": 1657,
+  "contributions": 4446,
   "issues": 62,
-  "mergedPRs": 251,
-  "prs": 272,
+  "mergedPRs": 264,
+  "prs": 286,
   "issuesAllTime": 62,
   "reviews": 3,
-  "starsAll": 89,
-  "mergedAllTime": 259,
+  "starsAll": 92,
+  "mergedAllTime": 272,
   "contributedTo": 20,
-  "followers": 157,
+  "followers": 158,
   "repos": 112,
-  "stars": 89,
-  "activeDays": 281,
+  "stars": 92,
+  "activeDays": 280,
   "longest": 68,
-  "last30": 733,
+  "last30": 760,
   "best": {
    "date": "2026-08-17",
    "contributionCount": 140
@@ -72,17 +72,17 @@
   "parts": [
    {
     "key": "Commits",
-    "detail": "2,422 · median 250",
-    "s": 0.9987876684653065,
+    "detail": "2,439 · median 250",
+    "s": 0.9988434847540492,
     "w": 2,
-    "pts": 1.997575336930613
+    "pts": 1.9976869695080983
    },
    {
     "key": "Pull requests",
-    "detail": "272 · median 50",
-    "s": 0.9769645434798265,
+    "detail": "286 · median 50",
+    "s": 0.9810282049313274,
     "w": 3,
-    "pts": 2.9308936304394795
+    "pts": 2.943084614793982
    },
    {
     "key": "Issues",
@@ -100,52 +100,24 @@
    },
    {
     "key": "Stars",
-    "detail": "89 · median 50",
-    "s": 0.6402877697841726,
+    "detail": "92 · median 50",
+    "s": 0.647887323943662,
     "w": 4,
-    "pts": 2.5611510791366903
+    "pts": 2.591549295774648
    },
    {
     "key": "Followers",
-    "detail": "157 · median 10",
-    "s": 0.9401197604790419,
+    "detail": "158 · median 10",
+    "s": 0.9404761904761905,
     "w": 1,
-    "pts": 0.9401197604790419
+    "pts": 0.9404761904761905
    }
   ],
-  "percentile": 17.52548324674522,
-  "total": 82,
+  "percentile": 17.16667271701945,
+  "total": 83,
   "letter": "A"
  },
  "days": [
-  {
-   "date": "2025-12-07",
-   "contributionCount": 0
-  },
-  {
-   "date": "2025-12-08",
-   "contributionCount": 0
-  },
-  {
-   "date": "2025-12-09",
-   "contributionCount": 0
-  },
-  {
-   "date": "2025-12-10",
-   "contributionCount": 0
-  },
-  {
-   "date": "2025-12-11",
-   "contributionCount": 0
-  },
-  {
-   "date": "2025-12-12",
-   "contributionCount": 26
-  },
-  {
-   "date": "2025-12-13",
-   "contributionCount": 19
-  },
   {
    "date": "2025-12-14",
    "contributionCount": 15
@@ -840,7 +812,7 @@
   },
   {
    "date": "2026-06-05",
-   "contributionCount": 7
+   "contributionCount": 6
   },
   {
    "date": "2026-06-06",
@@ -1600,7 +1572,11 @@
   },
   {
    "date": "2026-12-12",
-   "contributionCount": 11
+   "contributionCount": 20
+  },
+  {
+   "date": "2026-12-13",
+   "contributionCount": 24
   }
  ]
 }
