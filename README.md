@@ -179,7 +179,7 @@ Your agent edits a tool, restarts the server and calls it again, in the same ses
 
 ## 🤖 How I work with Claude Code
 
-Claude Code is my daily driver: superpowers for process, ECC for code quality, claude-mem for memory, and 32 public skills of my own, measured with my own Langfuse tracing.
+Claude Code is my daily driver: superpowers for process, ECC for code quality, claude-mem for memory, and 37 public skills of my own, measured with my own Langfuse tracing.
 
 <details>
 <summary><b>The layers, the numbers and my tooling</b></summary>
@@ -191,15 +191,15 @@ Claude Code is my daily driver: superpowers for process, ECC for code quality, c
 | **[superpowers](https://github.com/obra/superpowers)** | The process: brainstorm → written plan → test-first → verify with evidence before anything is called done |
 | **[ECC](https://github.com/affaan-m/ECC)** | Code-quality rules for Python and TypeScript, switched on per session when I write or review code |
 | **[claude-mem](https://github.com/thedotmack/claude-mem)** | Memory across sessions: what was tried, decided and shipped, so a new session starts where the last one stopped |
-| **[32 public skills](https://github.com/kaiser-data/marty-skills)** of my own | Built with my `skill-forge`, mostly research methodology learned the hard way in eval sprints: `systematic-study`, `seed-replicates-before-effects`, `detection-needs-a-denominator`, `numbers-from-primary-sources` |
+| **[37 public skills](https://github.com/kaiser-data/marty-skills)** of my own | Built with my `skill-forge`, mostly research methodology learned the hard way in eval sprints: `systematic-study`, `seed-replicates-before-effects`, `detection-needs-a-denominator`, `numbers-from-primary-sources` |
 
-Numbers from my own [Langfuse tracing](https://github.com/kaiser-data/claude-code-langfuse-tracing), 30 days to 9 Nov 2026:
+Numbers from my own [Langfuse tracing](https://github.com/kaiser-data/claude-code-langfuse-tracing), 30 days to 18 Dec 2026:
 
 <div align="center">
 
 | Traces | Observations | Tokens (30d) | Model |
 |:------:|:------------:|:------------:|:-----:|
-| **5.6K** | **67K** | **~4.0B** | Opus 5.5 for 99.9 % of tokens |
+| **3.7K** | **54K** | **~3.3B** | Opus 5.5 for 96 % of tokens |
 
 </div>
 
