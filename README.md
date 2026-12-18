@@ -33,9 +33,9 @@
 
 ## 📦 Open source in use
 
-### 🦊 [kitsune-mcp](https://github.com/kaiser-data/kitsune-mcp) — hot-reload for MCP servers
+### 🦊 [kitsune-mcp](https://github.com/kaiser-data/kitsune-mcp) — a dev loop for MCP servers
 
-Your agent edits an MCP tool, calls `reload("dev")` and tests the fix in the same session, with no client restart. It also mounts any of **130,000+ servers from 7 registries** mid-session, and runs community packages inside a hardened Docker cage.
+Your agent edits a tool, restarts the server and calls it again, in the same session: the client picks up the new schema, no client restart. It also mounts any of **130,000+ servers from 7 registries** mid-session, and runs community packages inside a hardened Docker cage.
 
 [![Listed in Awesome MCP Servers](https://img.shields.io/badge/Awesome_MCP_Servers-listed-fc60a8?style=flat-square&logo=awesomelists&logoColor=white)](https://github.com/punkpeye/awesome-mcp-servers#aggregators)
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-official-8a2be2?style=flat-square)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.kaiser-data%2Fkitsune-mcp)
