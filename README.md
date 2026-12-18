@@ -25,7 +25,7 @@
   <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" />
 </a>
 
-**🎯 Open to:** hackathon teams · open-source collabs on agents & LLM tooling — Berlin or remote
+**🎯 Open to:** AI/ML roles · contract work · hackathon teams · open-source collabs on agents & LLM tooling — Berlin or remote
 
 </div>
 
@@ -312,6 +312,6 @@ Levels by percentile: **S** ≤ 1 · **A+** ≤ 12.5 · **A** ≤ 25 · **A-** �
 
 <br/><br/>
 
-<sub>💬 Berlin-based · open to hackathon teams and open-source collabs — <a href="mailto:martinkaiser.bln@gmail.com">martinkaiser.bln@gmail.com</a></sub>
+<sub>💬 Berlin-based · open to AI/ML roles, contract work, hackathon teams and open-source collabs — <a href="mailto:martinkaiser.bln@gmail.com">martinkaiser.bln@gmail.com</a></sub>
 
 </div>
