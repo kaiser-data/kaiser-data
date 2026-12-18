@@ -10,7 +10,7 @@
 
 | 🏆 **8 wins · 15 podiums** | 🦊 **Awesome MCP Servers** | 🔬 **Top 10% · twice** | 💰 **Grant winner · twice** |
 |:--:|:--:|:--:|:--:|
-| hackathons 2025–2026 · **17 top finishes** | kitsune-mcp listed · ~6k downloads/mo | Apart Research sprints, 390+ and 230+ projects | mloda Call for Plugins, Sept + Nov 2026 |
+| hackathons 2025–2026 · **17 top finishes** | kitsune-mcp listed · ~7.5k downloads/mo | Apart Research sprints, 390+ and 230+ projects | mloda Call for Plugins, Sept + Nov 2026 |
 
 <a href="https://www.martin-kaiser-ai.de">
   <img src="https://img.shields.io/badge/Portfolio-00FF88?style=for-the-badge&logo=googlechrome&logoColor=0d1117&labelColor=0d1117" alt="Portfolio website" />
@@ -44,14 +44,15 @@ Your agent edits an MCP tool, calls `reload("dev")` and tests the fix in the sam
 [![npm downloads](https://img.shields.io/npm/dm/kitsune-mcp?style=flat-square&label=npm&color=cb3837)](https://www.npmjs.com/package/kitsune-mcp)
 [![Stars](https://img.shields.io/github/stars/kaiser-data/kitsune-mcp?style=flat-square&color=00ff88&labelColor=0d1117)](https://github.com/kaiser-data/kitsune-mcp)
 
-<sub>Merged into [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) (98k★, Oct 2026) · v0.27, 410+ commits, CI + coverage · `claude mcp add -s user kitsune -- uvx kitsune-mcp`</sub>
+<sub>Merged into [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) (99k★, Oct 2026) · v0.28, 430+ commits, CI + coverage · `claude mcp add -s user kitsune -- uvx kitsune-mcp`</sub>
 
 | Tool | What it does |
 |:--|:--|
-| [`mloda-community-german-ledger`](https://pypi.org/project/mloda-community-german-ledger/) [![PyPI downloads](https://img.shields.io/pypi/dm/mloda-community-german-ledger?style=flat-square&label=PyPI&color=3775A9)](https://pypi.org/project/mloda-community-german-ledger/) | Totals from German GDPdU and DATEV audit exports that name the rows they came from, or refuse to give one. Merged into the official [mloda-registry](https://github.com/mloda-ai/mloda-registry/pull/1151). 💰 Won mloda's Call for Plugins twice; the round-2 [eForms branch](https://github.com/kaiser-data/mloda-eforms-spike) (EU public tenders, every answer traced to its field) ships Dec 2026 |
+| [`mloda-community-german-ledger`](https://pypi.org/project/mloda-community-german-ledger/) [![PyPI downloads](https://img.shields.io/pypi/dm/mloda-community-german-ledger?style=flat-square&label=PyPI&color=3775A9)](https://pypi.org/project/mloda-community-german-ledger/) | Totals from German GDPdU and DATEV audit exports that name the rows they came from, or refuse to give one. Merged into the official [mloda-registry](https://github.com/mloda-ai/mloda-registry/pull/1151). 💰 Round-1 winner of mloda's Call for Plugins |
+| [`meet2invoice`](https://github.com/qonto/skills/tree/main/community/meet2invoice) | A sales call becomes a sent Qonto invoice: a Claude Code skill on the official Qonto MCP reads a transcript, notes or calendar event, previews the deal and asks before every write. Merged into Qonto's official [skills repo](https://github.com/qonto/skills/pull/54) (Nov 2026) |
 | [`free-llm-proxy-router`](https://github.com/kaiser-data/free-llm-proxy-router) | One Go binary turns every free LLM tier (Groq, Gemini, OpenRouter, Cerebras, GitHub Models…) into a single OpenAI-compatible endpoint with automatic fallback |
 | [`claude-code-langfuse-tracing`](https://github.com/kaiser-data/claude-code-langfuse-tracing) | A Stop hook replays Claude Code transcripts into Langfuse as backdated, session-grouped traces with token and cost; fail-open, secret in the macOS Keychain |
-| [**Astrolab**](https://github.com/kaiser-data/star-astrolab) · [▶ Live](https://star-astrolab.vercel.app) | Your GitHub stars as a decision tool: **2,800+ starred repos** in a 3D knowledge graph (48 communities), health and lifecycle scores, and **29 landscape reports** that answer *"which tool should I use for X?"*. Built offline, no LLM in the hot path, refreshed weekly |
+| [**Astrolab**](https://github.com/kaiser-data/star-astrolab) · [▶ Live](https://star-astrolab.vercel.app) | Your GitHub stars as a decision tool: **2,800+ starred repos** in a 3D knowledge graph (48 communities), health and lifecycle scores, and **29 landscape reports** that answer *"which tool should I use for X?"*. Built offline, no LLM in the hot path, refreshed weekly. Agents can ask it too: the [Astrolab MCP server](https://github.com/kaiser-data/astrolab-mcp) picks vetted tools per task and flags risky dependencies |
 
 <br/>
 
@@ -59,17 +60,18 @@ Your agent edits an MCP tool, calls `reload("dev")` and tests the fix in the sam
 
 | | Project | Why it matters | |
 |:--|:--|:--|:--|
+| 💰 | **[eForms for mloda](https://github.com/mloda-ai/mloda-registry/tree/main/mloda/community/feature_groups/experimental/eforms)**<br/><sub>Grant winner · mloda Call for Plugins, round 2 · merged Dec 2026</sub> | Which EU tender lots can a supplier still bid on right now? Reads TED eForms notices with buyers' corrections applied, and every value names the XML element it came from, or the reason it can't. On a real notice the original says the deadline passed five weeks ago; the correction gives two more days. Merged into the official mloda-registry | [PR #1846](https://github.com/mloda-ai/mloda-registry/pull/1846) |
 | 🏆 | **[Diarium](https://github.com/kaiser-data/diarium-designx)**<br/><sub>Best Design · XDESIGN Hackathon · CODE University Berlin · Dec 2026</sub> | A diary you speak instead of type: every week becomes a 3D book with handwritten pages, taped photos and tickets, read back on tape in ElevenLabs voices. Page turns are computed every frame in three.js, nothing is a canned animation. Picked from the 9 teams that pitched. Team: [Filip Hlavsa](https://www.linkedin.com/in/filip-hlavsa-920bb5248/), [Sarib Samdani](https://www.linkedin.com/in/sarib-samdani/), [Oscar Grillborzer](https://www.linkedin.com/in/oscar-grillborzer/) | [▶ Live](https://diarium-61d.pages.dev) |
 | 🥉 | **[Dream Orchestra](https://github.com/kaiser-data/Dream-Orchestra)**<br/><sub>3rd · Dream Labs track · Robotics × AI HackLab Berlin · Nov 2026</sub> | Robot cells drawn as workflows (skills, machine steps, sensors, error paths) and run in MuJoCo. A Dream-1 fine-tune lifts cell success from **6/40 to 14–17/40** across three trainings but forgets an outside skill (6/20 → 0/20), so the app decides per task which checkpoint may run | [▶ Live](https://dream-orchestra.vercel.app) · [results](https://cell-finetune-results.martinkaiser-bln.workers.dev) |
-| 🥈 | **[Friends with Benefits](https://github.com/kaiser-data/friends-with-benefits)**<br/><sub>2nd · Stripe × Supabase Hack Berlin · Oct 2026</sub> | One sentence from a shop owner becomes a booking page with an ambassador crew. Rewards fire only on a real Stripe payment, so fake sign-ups farm nothing | [▶ Live](https://www.friends-with-benefits.quest) |
 
 <details>
-<summary><b>🏅 All-time highlights</b> — 1st place solo · Top 10% at Apart · twice · 0.930 macro-F1 · Sayproof</summary>
+<summary><b>🏅 All-time highlights</b> — 1st place solo · 2nd at Stripe × Supabase · Top 10% at Apart · twice · 0.930 macro-F1 · Sayproof</summary>
 
 <br/>
 
 | | Project | Why it matters | |
 |:--|:--|:--|:--|
+| 🥈 | **[Friends with Benefits](https://github.com/kaiser-data/friends-with-benefits)**<br/><sub>2nd · Stripe × Supabase Hack Berlin · Oct 2026</sub> | One sentence from a shop owner becomes a booking page with an ambassador crew. Rewards fire only on a real Stripe payment, so fake sign-ups farm nothing | [▶ Live](https://www.friends-with-benefits.quest) |
 | 🔬 | **[How Price-Aware Are AI Agents?](https://github.com/kaiser-data/auditing-llm-pricing-agents)**<br/><sub>Top 10% of 390+ · Apart AI Collusion Sprint · Oct 2026</sub> | Legal price rules such as offer holds and fuel-price locks make a non-collusive agent look like it punishes rivals. An open-loop replay separates the market rule from the agent's policy, so collusion audits stop flagging the rule | [▶ Live](https://llm-pricing-audit.pages.dev) |
 | 🥇 | **[reaction-dynamics](https://github.com/kaiser-data/reaction-dynamics)**<br/><sub>1st · Cognee × Qdrant Hack Night · solo</sub> | Team-behavior analytics from Slack reaction timing: KS-test classifier + Cognee/Qdrant knowledge graph | [▶ Live](https://reaction-dynamics-berlin.netlify.app) · [graph](https://reaction-dynamics-berlin.netlify.app/graph.html) |
 | 🏅 | **GLiNER2 action classifier** *(private)*<br/><sub>Top 10% · Apart AI Incident Response Sprint · Sept 2026</sub> | A fine-tuned 307M encoder flags agent action commitments in **18 ms vs 520 ms** for a hosted Qwen baseline, catching 14 of 15 actions vs 10 — a high-recall tripwire for agent monitoring | |
@@ -118,7 +120,7 @@ Your agent edits an MCP tool, calls `reload("dev")` and tests the fix in the sam
 |:--|:--|:--|
 | 🏅 **Top 10%** of 390+ | **[Apart](https://apartresearch.com) AI Collusion Sprint** · Markets & collusion + Detection & audit · Oct 2026 | *[How Price-Aware Are AI Agents? Rival Cuts and Legal Rules](https://github.com/kaiser-data/auditing-llm-pricing-agents)* — legal price rules mimic the punish-and-recover pattern collusion audits look for |
 | 🏅 **Top 10%** of 230+ | **[Apart](https://apartresearch.com) AI Incident Response Sprint** · Containment · Sept 2026 | *GLiNER2 as a fast action classifier for agent monitoring* *(private)* |
-| 💰 **Grant winner** | **[mloda](https://mloda.ai) Call for Plugins** · round 2, "Build a branch of mloda" · Nov 2026 | *[eForms branch](https://github.com/kaiser-data/mloda-eforms-spike)* — EU public tenders from TED, every answer traced to its field in the notice · ships Dec 2026 |
+| 💰 **Grant winner** | **[mloda](https://mloda.ai) Call for Plugins** · round 2, "Build a branch of mloda" · Nov 2026 | *[eForms branch](https://github.com/mloda-ai/mloda-registry/tree/main/mloda/community/feature_groups/experimental/eforms)* — EU public tenders from TED, every answer traced to its field in the notice · merged into [mloda-registry](https://github.com/mloda-ai/mloda-registry/pull/1846), Dec 2026 |
 | 💰 **Grant winner** | **[mloda](https://mloda.ai) Call for Plugins** · round 1 · Sept 2026 | *[German Ledger](https://pypi.org/project/mloda-community-german-ledger/)* — merged into [mloda-registry](https://github.com/mloda-ai/mloda-registry/pull/1151), on PyPI |
 | 📝 Submitted | **Apart Digital Minds Sprint** · Aug 2026 | *[Coherence Without Content](https://github.com/kaiser-data/do_models_have_minds)* — a missing content control for preference-coherence metrics |
 | 📝 Submitted | **Apart Secret Loyalties Hackathon** · Berlin, July 2026 | *[secret-localities-strategies](https://github.com/kaiser-data/secret-localities-strategies)* — activation forensics for hidden loyalties |
@@ -146,7 +148,7 @@ Your agent edits an MCP tool, calls `reload("dev")` and tests the fix in the sam
 ## 🗂️ More projects
 
 <details>
-<summary><b>🧩 Agents · ⚡ Edge AI · 📊 ML · 🔁 Automation — 15 more repos</b> <sub>(a slice of 203, 139 public)</sub></summary>
+<summary><b>🧩 Agents · ⚡ Edge AI · 📊 ML · 🔁 Automation — 15 more repos</b> <sub>(a slice of 208, 141 public)</sub></summary>
 
 <br/>
 
@@ -255,7 +257,7 @@ Numbers from my own [Langfuse tracing](https://github.com/kaiser-data/claude-cod
 <!-- Reliable badges (always render) -->
 <img src="https://komarev.com/ghpvc/?username=kaiser-data&label=Profile+views&color=00ff88&style=for-the-badge&labelColor=0d1117" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/kaiser-data?style=for-the-badge&logo=github&label=Followers&color=00ff88&labelColor=0d1117" alt="Followers" />
-<img src="https://img.shields.io/badge/Public_Repos-139-00ff88?style=for-the-badge&logo=github&labelColor=0d1117" alt="139 public repos" />
+<img src="https://img.shields.io/badge/Public_Repos-141-00ff88?style=for-the-badge&logo=github&labelColor=0d1117" alt="141 public repos" />
 <img src="https://img.shields.io/badge/Contributions_(12mo)-4,200+_·_top_1%25-00ff88?style=for-the-badge&logo=github&labelColor=0d1117" alt="4,200+ contributions in the last 12 months, top 1% of GitHub accounts" />
 
 <br/><br/>
