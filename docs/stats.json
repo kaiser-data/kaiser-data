@@ -1,22 +1,22 @@
 {
  "name": "Martin Kaiser",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "metrics": {
-  "commits": 2425,
-  "privateContribs": 1658,
-  "contributions": 4474,
-  "issues": 62,
-  "mergedPRs": 288,
-  "prs": 309,
-  "issuesAllTime": 62,
+  "commits": 2405,
+  "privateContribs": 1675,
+  "contributions": 4500,
+  "issues": 63,
+  "mergedPRs": 289,
+  "prs": 310,
+  "issuesAllTime": 63,
   "reviews": 3,
-  "starsAll": 99,
-  "mergedAllTime": 296,
-  "contributedTo": 20,
-  "followers": 167,
+  "starsAll": 100,
+  "mergedAllTime": 297,
+  "contributedTo": 19,
+  "followers": 174,
   "repos": 112,
-  "stars": 99,
-  "activeDays": 285,
+  "stars": 100,
+  "activeDays": 286,
   "longest": 68,
   "last30": 700,
   "best": {
@@ -72,24 +72,24 @@
   "parts": [
    {
     "key": "Commits",
-    "detail": "2,425 · median 250",
-    "s": 0.9987977105338428,
+    "detail": "2,405 · median 250",
+    "s": 0.998729158344295,
     "w": 2,
-    "pts": 1.9975954210676856
+    "pts": 1.99745831668859
    },
    {
     "key": "Pull requests",
-    "detail": "309 · median 50",
-    "s": 0.9862077656829585,
+    "detail": "310 · median 50",
+    "s": 0.9863976474484981,
     "w": 3,
-    "pts": 2.9586232970488755
+    "pts": 2.9591929423454943
    },
    {
     "key": "Issues",
-    "detail": "62 · median 25",
-    "s": 0.8207555939980216,
+    "detail": "63 · median 25",
+    "s": 0.8256570417061994,
     "w": 1,
-    "pts": 0.8207555939980216
+    "pts": 0.8256570417061994
    },
    {
     "key": "Reviews",
@@ -100,20 +100,20 @@
    },
    {
     "key": "Stars",
-    "detail": "99 · median 50",
-    "s": 0.6644295302013423,
+    "detail": "100 · median 50",
+    "s": 0.6666666666666666,
     "w": 4,
-    "pts": 2.6577181208053693
+    "pts": 2.6666666666666665
    },
    {
     "key": "Followers",
-    "detail": "167 · median 10",
-    "s": 0.943502824858757,
+    "detail": "174 · median 10",
+    "s": 0.9456521739130435,
     "w": 1,
-    "pts": 0.943502824858757
+    "pts": 0.9456521739130435
    }
   ],
-  "percentile": 16.461317773454688,
+  "percentile": 16.324385410610674,
   "total": 84,
   "letter": "A"
  },
@@ -816,7 +816,7 @@
   },
   {
    "date": "2026-06-13",
-   "contributionCount": 14
+   "contributionCount": 13
   },
   {
    "date": "2026-06-14",
@@ -1576,6 +1576,10 @@
   },
   {
    "date": "2026-12-20",
+   "contributionCount": 27
+  },
+  {
+   "date": "2026-12-21",
    "contributionCount": 10
   }
  ]
