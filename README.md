@@ -33,7 +33,12 @@
 
 ## 📦 Open source in use
 
-### 🦊 [kitsune-mcp](https://github.com/kaiser-data/kitsune-mcp) — a dev loop for MCP servers
+<sub>The name opens the repo, the arrow opens the details.</sub>
+
+<details>
+<summary>🦊 <a href="https://github.com/kaiser-data/kitsune-mcp"><b>kitsune-mcp</b></a> — a dev loop for MCP servers: edit a tool, call it again, no client restart</summary>
+
+<br/>
 
 Your agent edits a tool, restarts the server and calls it again, in the same session: the client picks up the new schema, no client restart. It also mounts any of **130,000+ servers from 7 registries** mid-session, and runs community packages inside a hardened Docker cage.
 
@@ -46,26 +51,94 @@ Your agent edits a tool, restarts the server and calls it again, in the same ses
 
 <sub>Merged into [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) (99k★, Oct 2026) · v0.28, 430+ commits, CI + coverage · `claude mcp add -s user kitsune -- uvx kitsune-mcp`</sub>
 
-| Tool | What it does |
-|:--|:--|
-| [`mloda-community-german-ledger`](https://pypi.org/project/mloda-community-german-ledger/) [![PyPI downloads](https://img.shields.io/pypi/dm/mloda-community-german-ledger?style=flat-square&label=PyPI&color=3775A9)](https://pypi.org/project/mloda-community-german-ledger/) | Totals from German GDPdU and DATEV audit exports that name the rows they came from, or refuse to give one. Merged into the official [mloda-registry](https://github.com/mloda-ai/mloda-registry/pull/1151). 💰 Round-1 winner of mloda's Call for Plugins |
-| [`meet2invoice`](https://github.com/qonto/skills/tree/main/community/meet2invoice) | A sales call becomes a sent Qonto invoice: a Claude Code skill on the official Qonto MCP reads a transcript, notes or calendar event, previews the deal and asks before every write. Merged into Qonto's official [skills repo](https://github.com/qonto/skills/pull/54) (Nov 2026) |
-| [`free-llm-proxy-router`](https://github.com/kaiser-data/free-llm-proxy-router) | One Go binary turns every free LLM tier (Groq, Gemini, OpenRouter, Cerebras, GitHub Models…) into a single OpenAI-compatible endpoint with automatic fallback |
-| [`claude-code-langfuse-tracing`](https://github.com/kaiser-data/claude-code-langfuse-tracing) | A Stop hook replays Claude Code transcripts into Langfuse as backdated, session-grouped traces with token and cost; fail-open, secret in the macOS Keychain |
-| [**Astrolab**](https://github.com/kaiser-data/star-astrolab) · [▶ Live](https://star-astrolab.vercel.app) | Your GitHub stars as a decision tool: **2,800+ starred repos** in a 3D knowledge graph (48 communities), health and lifecycle scores, and **29 landscape reports** that answer *"which tool should I use for X?"*. Built offline, no LLM in the hot path, refreshed weekly. Agents can ask it too: the [Astrolab MCP server](https://github.com/kaiser-data/astrolab-mcp) picks vetted tools per task and flags risky dependencies |
+</details>
+
+<details>
+<summary>⭐ <a href="https://github.com/kaiser-data/star-astrolab"><b>Astrolab</b></a> — your GitHub stars as a decision tool, in a 3D knowledge graph · <a href="https://star-astrolab.vercel.app">▶ Live</a></summary>
 
 <br/>
 
-## ⭐ Recent highlights
+Your GitHub stars as a decision tool: **2,800+ starred repos** in a 3D knowledge graph (48 communities), health and lifecycle scores, and **29 landscape reports** that answer *"which tool should I use for X?"*. Built offline, no LLM in the hot path, refreshed weekly. Agents can ask it too: the [Astrolab MCP server](https://github.com/kaiser-data/astrolab-mcp) picks vetted tools per task and flags risky dependencies
 
-| | Project | Why it matters | |
-|:--|:--|:--|:--|
-| 💰 | **[eForms for mloda](https://github.com/mloda-ai/mloda-registry/tree/main/mloda/community/feature_groups/experimental/eforms)**<br/><sub>Grant winner · mloda Call for Plugins, round 2 · merged Dec 2026</sub> | Which EU tender lots can a supplier still bid on right now? Reads TED eForms notices with buyers' corrections applied, and every value names the XML element it came from, or the reason it can't. On a real notice the original says the deadline passed five weeks ago; the correction gives two more days. Merged into the official mloda-registry | [PR #1846](https://github.com/mloda-ai/mloda-registry/pull/1846) |
-| 🏆 | **[Diarium](https://github.com/kaiser-data/diarium-designx)**<br/><sub>Best Design · XDESIGN Hackathon · CODE University Berlin · Dec 2026</sub> | A diary you speak instead of type: every week becomes a 3D book with handwritten pages, taped photos and tickets, read back on tape in ElevenLabs voices. Page turns are computed every frame in three.js, nothing is a canned animation. Picked from the 9 teams that pitched. Team: [Filip Hlavsa](https://www.linkedin.com/in/filip-hlavsa-920bb5248/), [Sarib Samdani](https://www.linkedin.com/in/sarib-samdani/), [Oscar Grillborzer](https://www.linkedin.com/in/oscar-grillborzer/) | [▶ Live](https://diarium-61d.pages.dev) |
-| 🥉 | **[Dream Orchestra](https://github.com/kaiser-data/Dream-Orchestra)**<br/><sub>3rd · Dream Labs track · Robotics × AI HackLab Berlin · Nov 2026</sub> | Robot cells drawn as workflows (skills, machine steps, sensors, error paths) and run in MuJoCo. A Dream-1 fine-tune lifts cell success from **6/40 to 14–17/40** across three trainings but forgets an outside skill (6/20 → 0/20), so the app decides per task which checkpoint may run | [▶ Live](https://dream-orchestra.vercel.app) · [results](https://cell-finetune-results.martinkaiser-bln.workers.dev) |
+</details>
 
 <details>
-<summary><b>🏅 All-time highlights</b> — 1st place solo · 2nd at Stripe × Supabase · Top 10% at Apart · twice · 0.930 macro-F1 · Sayproof</summary>
+<summary>🔀 <a href="https://github.com/kaiser-data/free-llm-proxy-router"><b>free-llm-proxy-router</b></a> — every free LLM tier behind one OpenAI-compatible endpoint</summary>
+
+<br/>
+
+One Go binary turns every free LLM tier (Groq, Gemini, OpenRouter, Cerebras, GitHub Models…) into a single OpenAI-compatible endpoint with automatic fallback
+
+</details>
+
+<details>
+<summary>📒 <a href="https://github.com/mloda-ai/mloda-registry/tree/main/mloda/community/feature_groups/experimental/german_ledger"><b>german-ledger</b></a> — audit totals that name their source rows, in the official mloda-registry</summary>
+
+<br/>
+
+Totals from German GDPdU and DATEV audit exports that name the rows they came from, or refuse to give one. Merged into the official [mloda-registry](https://github.com/mloda-ai/mloda-registry/pull/1151). 💰 Round-1 winner of mloda's Call for Plugins
+
+[![PyPI downloads](https://img.shields.io/pypi/dm/mloda-community-german-ledger?style=flat-square&label=PyPI&color=3775A9)](https://pypi.org/project/mloda-community-german-ledger/)
+
+</details>
+
+<details>
+<summary>🧾 <a href="https://github.com/qonto/skills/tree/main/community/meet2invoice"><b>meet2invoice</b></a> — from sales call to sent invoice, in Qonto's official skills repo</summary>
+
+<br/>
+
+A sales call becomes a sent Qonto invoice: a Claude Code skill on the official Qonto MCP reads a transcript, notes or calendar event, previews the deal and asks before every write. Merged into Qonto's official [skills repo](https://github.com/qonto/skills/pull/54) (Nov 2026)
+
+</details>
+
+<details>
+<summary>📡 <a href="https://github.com/kaiser-data/claude-code-langfuse-tracing"><b>claude-code-langfuse-tracing</b></a> — Claude Code sessions as Langfuse traces, with tokens and cost</summary>
+
+<br/>
+
+A Stop hook replays Claude Code transcripts into Langfuse as backdated, session-grouped traces with token and cost; fail-open, secret in the macOS Keychain
+
+</details>
+
+<br/>
+
+## ⭐ Highlights
+
+<details>
+<summary>💰 <a href="https://github.com/mloda-ai/mloda-registry/tree/main/mloda/community/feature_groups/experimental/eforms"><b>eForms for mloda</b></a> — which EU tenders are still open? · <i>Grant winner, Dec 2026</i></summary>
+
+<br/>
+
+**mloda Call for Plugins, round 2 · merged Dec 2026**
+
+Which EU tender lots can a supplier still bid on right now? Reads TED eForms notices with buyers' corrections applied, and every value names the XML element it came from, or the reason it can't. On a real notice the original says the deadline passed five weeks ago; the correction gives two more days. Merged into the official mloda-registry · [PR #1846](https://github.com/mloda-ai/mloda-registry/pull/1846)
+
+</details>
+
+<details>
+<summary>🏆 <a href="https://github.com/kaiser-data/diarium-designx"><b>Diarium</b></a> — a spoken diary that becomes a 3D book · <i>Best Design, XDESIGN, Dec 2026</i> · <a href="https://diarium-61d.pages.dev">▶ Live</a></summary>
+
+<br/>
+
+**Best Design · XDESIGN Hackathon · CODE University Berlin · Dec 2026**
+
+A diary you speak instead of type: every week becomes a 3D book with handwritten pages, taped photos and tickets, read back on tape in ElevenLabs voices. Page turns are computed every frame in three.js, nothing is a canned animation. Picked from the 9 teams that pitched. Team: [Filip Hlavsa](https://www.linkedin.com/in/filip-hlavsa-920bb5248/), [Sarib Samdani](https://www.linkedin.com/in/sarib-samdani/), [Oscar Grillborzer](https://www.linkedin.com/in/oscar-grillborzer/)
+
+</details>
+
+<details>
+<summary>🥉 <a href="https://github.com/kaiser-data/Dream-Orchestra"><b>Dream Orchestra</b></a> — robot cells drawn as workflows · <i>3rd, Dream Labs track, Nov 2026</i> · <a href="https://dream-orchestra.vercel.app">▶ Live</a></summary>
+
+<br/>
+
+**3rd · Dream Labs track · Robotics × AI HackLab Berlin · Nov 2026**
+
+Robot cells drawn as workflows (skills, machine steps, sensors, error paths) and run in MuJoCo. A Dream-1 fine-tune lifts cell success from **6/40 to 14–17/40** across three trainings but forgets an outside skill (6/20 → 0/20), so the app decides per task which checkpoint may run · [results](https://cell-finetune-results.martinkaiser-bln.workers.dev)
+
+</details>
+
+<details>
+<summary><b>🏅 All-time highlights</b> — 1st place solo · 2nd at Stripe × Supabase · 2× Top 10% at Apart · 2 more</summary>
 
 <br/>
 
@@ -83,12 +156,6 @@ Your agent edits a tool, restarts the server and calls it again, in the same ses
 <br/>
 
 ## 🏆 Track record
-
-<div align="center">
-
-**8 wins · 15 podiums · 17 top finishes · 2025–2026**
-
-</div>
 
 <details>
 <summary><b>🗓️ 2026 — 4 wins · 9 podiums · 11 top finishes</b></summary>
@@ -145,10 +212,10 @@ Your agent edits a tool, restarts the server and calls it again, in the same ses
 
 <br/>
 
-## 🗂️ More projects
+## ➕ More
 
 <details>
-<summary><b>🧩 Agents · ⚡ Edge AI · 📊 ML · 🔁 Automation — 15 more repos</b> <sub>(a slice of 208, 141 public)</sub></summary>
+<summary><b>🗂️ 15 more repos</b> — agents · edge AI · ML · automation <sub>(a slice of 208, 141 public)</sub></summary>
 
 <br/>
 
@@ -175,16 +242,12 @@ Your agent edits a tool, restarts the server and calls it again, in the same ses
 
 </details>
 
-<br/>
+<details>
+<summary><b>🤖 How I work with Claude Code</b> — the layers, 37 public skills, my own tracing</summary>
 
-## 🤖 How I work with Claude Code
+<br/>
 
 Claude Code is my daily driver: superpowers for process, ECC for code quality, claude-mem for memory, and 37 public skills of my own, measured with my own Langfuse tracing.
-
-<details>
-<summary><b>The layers, the numbers and my tooling</b></summary>
-
-<br/>
 
 | Layer | What it does in my sessions |
 |:--|:--|
@@ -208,12 +271,8 @@ Numbers from my own [Langfuse tracing](https://github.com/kaiser-data/claude-cod
 
 </details>
 
-<br/>
-
-## 💡 Tech stack
-
 <details>
-<summary><b>Python · TypeScript · Go · LangGraph · Claude · MCP · PyTorch · Supabase · Docker · AWS</b> <sub>+ 11 more</sub></summary>
+<summary><b>💡 Tech stack</b> — Python · TypeScript · Go · LangGraph · Claude · MCP · PyTorch · AWS <sub>+ 13 more</sub></summary>
 
 <br/>
 
@@ -241,12 +300,15 @@ Numbers from my own [Langfuse tracing](https://github.com/kaiser-data/claude-cod
 
 </details>
 
-<br/>
+<details>
+<summary><b>🎭 Beyond code</b> — Toastmasters · chess</summary>
 
-## 🎭 Beyond code
+<br/>
 
 🎤 **VP Public Relations** · Toastmasters Club Berliner Rhetorikmeister<br/>
 ♟️ **Teams Organizer** · Chessclub Weisse Dame e.V. *(200 members)*
+
+</details>
 
 <br/>
 
@@ -303,14 +365,23 @@ Levels by percentile: **S** ≤ 1 · **A+** ≤ 12.5 · **A** ≤ 25 · **A-** �
 
 </details>
 
-<div align="center">
+<details>
+<summary><b>Top languages</b></summary>
 
 <br/>
+
+<div align="center">
 
 <img height="185" alt="Top languages by repository" src="https://raw.githubusercontent.com/kaiser-data/kaiser-data/main/profile-summary-card-output/chartreuse_dark/1-repos-per-language.svg" />
 <img height="185" alt="Top languages by commit" src="https://raw.githubusercontent.com/kaiser-data/kaiser-data/main/profile-summary-card-output/chartreuse_dark/2-most-commit-language.svg" />
 
-<br/><br/>
+</div>
+
+</details>
+
+<br/>
+
+<div align="center">
 
 <sub>💬 Berlin-based · open to AI/ML roles, contract work, hackathon teams and open-source collabs — <a href="mailto:martinkaiser.bln@gmail.com">martinkaiser.bln@gmail.com</a></sub>
 
