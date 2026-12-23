@@ -4,6 +4,8 @@
 
 ### AI/ML Engineer · PhD Physics · Berlin
 
+💼 **AI-Driven Data Manager** at **Science & Startups**
+
 **I build LLM agents and evidence-bound document pipelines — and measure whether they work.**
 
 <br/>
