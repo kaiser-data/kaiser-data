@@ -1,24 +1,24 @@
 {
  "name": "Martin Kaiser",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "metrics": {
-  "commits": 2409,
-  "privateContribs": 1683,
-  "contributions": 4515,
+  "commits": 2424,
+  "privateContribs": 1687,
+  "contributions": 4547,
   "issues": 63,
-  "mergedPRs": 291,
-  "prs": 313,
+  "mergedPRs": 304,
+  "prs": 327,
   "issuesAllTime": 63,
   "reviews": 3,
-  "starsAll": 103,
-  "mergedAllTime": 299,
+  "starsAll": 104,
+  "mergedAllTime": 312,
   "contributedTo": 19,
-  "followers": 173,
+  "followers": 172,
   "repos": 112,
-  "stars": 103,
-  "activeDays": 286,
+  "stars": 104,
+  "activeDays": 288,
   "longest": 68,
-  "last30": 582,
+  "last30": 612,
   "best": {
    "date": "2026-08-17",
    "contributionCount": 140
@@ -72,17 +72,17 @@
   "parts": [
    {
     "key": "Commits",
-    "detail": "2,409 · median 250",
-    "s": 0.9987431745631824,
+    "detail": "2,424 · median 250",
+    "s": 0.9987943724542055,
     "w": 2,
-    "pts": 1.9974863491263648
+    "pts": 1.997588744908411
    },
    {
     "key": "Pull requests",
-    "detail": "313 · median 50",
-    "s": 0.9869517512589318,
+    "detail": "327 · median 50",
+    "s": 0.9892535795457833,
     "w": 3,
-    "pts": 2.960855253776795
+    "pts": 2.9677607386373497
    },
    {
     "key": "Issues",
@@ -100,20 +100,20 @@
    },
    {
     "key": "Stars",
-    "detail": "103 · median 50",
-    "s": 0.673202614379085,
+    "detail": "104 · median 50",
+    "s": 0.6753246753246753,
     "w": 4,
-    "pts": 2.69281045751634
+    "pts": 2.7012987012987013
    },
    {
     "key": "Followers",
-    "detail": "173 · median 10",
-    "s": 0.9453551912568307,
+    "detail": "172 · median 10",
+    "s": 0.945054945054945,
     "w": 1,
-    "pts": 0.9453551912568307
+    "pts": 0.945054945054945
    }
   ],
-  "percentile": 16.094909143422864,
+  "percentile": 15.968276824897243,
   "total": 84,
   "letter": "A"
  },
@@ -824,7 +824,7 @@
   },
   {
    "date": "2026-06-15",
-   "contributionCount": 44
+   "contributionCount": 43
   },
   {
    "date": "2026-06-16",
@@ -1584,7 +1584,11 @@
   },
   {
    "date": "2026-12-22",
-   "contributionCount": 0
+   "contributionCount": 23
+  },
+  {
+   "date": "2026-12-23",
+   "contributionCount": 10
   }
  ]
 }
