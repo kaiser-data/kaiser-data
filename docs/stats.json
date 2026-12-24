@@ -2,23 +2,23 @@
  "name": "Martin Kaiser",
  "updated": "2026-12-23",
  "metrics": {
-  "commits": 2424,
+  "commits": 2434,
   "privateContribs": 1687,
-  "contributions": 4547,
+  "contributions": 4560,
   "issues": 63,
-  "mergedPRs": 304,
-  "prs": 327,
-  "issuesAllTime": 63,
+  "mergedPRs": 337,
+  "prs": 366,
+  "issuesAllTime": 64,
   "reviews": 3,
-  "starsAll": 104,
-  "mergedAllTime": 312,
+  "starsAll": 107,
+  "mergedAllTime": 346,
   "contributedTo": 19,
   "followers": 172,
   "repos": 112,
   "stars": 104,
   "activeDays": 288,
   "longest": 68,
-  "last30": 612,
+  "last30": 625,
   "best": {
    "date": "2026-08-17",
    "contributionCount": 140
@@ -72,24 +72,24 @@
   "parts": [
    {
     "key": "Commits",
-    "detail": "2,424 · median 250",
-    "s": 0.9987943724542055,
+    "detail": "2,434 · median 250",
+    "s": 0.9988273404028465,
     "w": 2,
-    "pts": 1.997588744908411
+    "pts": 1.997654680805693
    },
    {
     "key": "Pull requests",
-    "detail": "327 · median 50",
-    "s": 0.9892535795457833,
+    "detail": "366 · median 50",
+    "s": 0.993741641581331,
     "w": 3,
-    "pts": 2.9677607386373497
+    "pts": 2.981224924743993
    },
    {
     "key": "Issues",
-    "detail": "63 · median 25",
-    "s": 0.8256570417061994,
+    "detail": "64 · median 25",
+    "s": 0.830424459069041,
     "w": 1,
-    "pts": 0.8256570417061994
+    "pts": 0.830424459069041
    },
    {
     "key": "Reviews",
@@ -100,10 +100,10 @@
    },
    {
     "key": "Stars",
-    "detail": "104 · median 50",
-    "s": 0.6753246753246753,
+    "detail": "107 · median 50",
+    "s": 0.6815286624203821,
     "w": 4,
-    "pts": 2.7012987012987013
+    "pts": 2.7261146496815285
    },
    {
     "key": "Followers",
@@ -113,7 +113,7 @@
     "pts": 0.945054945054945
    }
   ],
-  "percentile": 15.968276824897243,
+  "percentile": 15.608997760317278,
   "total": 84,
   "letter": "A"
  },
@@ -1588,7 +1588,7 @@
   },
   {
    "date": "2026-12-23",
-   "contributionCount": 10
+   "contributionCount": 23
   }
  ]
 }

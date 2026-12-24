@@ -61,11 +61,12 @@ query($login:String!, $mergedQuery:String!){
 
 // ---- Activity benchmark ----
 // The readme-stats percentile is not a rank among real users: it scores each input against
-// hand-picked medians, and stars dominate. This is a measured comparison instead: 400 random
-// GitHub user accounts (random ids, seed 42, sampled 2026-11-10), 12-month contribution totals.
-// None reached 3,356, so top 1% holds at 95% confidence (rule of three: 3/400 = 0.75%).
-// Re-run the sample before changing the claim; it is only valid while contributions stay at that level.
-const ACTIVITY_BENCHMARK = { minContributions: 3156, label: "top 1 % on GitHub", note: "by contributions · 400-account sample" };
+// hand-picked medians, and stars dominate. This is a measured comparison instead: 41,263 random
+// GitHub user accounts (60,000 random ids, seed 20261223, sampled 2026-12-23), 12-month
+// contribution totals as shown on the profile. 41 had 4,560 or more: 0.10%, 95% upper bound 0.13%.
+// At 3,500 it is 54 accounts (0.13%, upper bound below 0.2%), so the label holds from there.
+// Re-run the sample before changing the claim.
+const ACTIVITY_BENCHMARK = { minContributions: 3500, label: "top 0.2 % on GitHub", note: "by contributions · 41k-account sample" };
 
 // ---- Rank ----
 // The github-readme-stats rank, ported 1:1 from anuraghazra/github-readme-stats
@@ -274,7 +275,7 @@ function renderCard({ name, updated, g, m, weeks, figures }) {
   const heatW = weeks.length * (cell + gap) - gap;
   const legendX = hx + heatW + 24;
 
-  return `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${esc(name)} GitHub stats — rank ${esc(g.letter)} (github-readme-stats formula); activity top 1 percent of GitHub accounts by contributions; ${fmtFull(m.contributions)} contributions, ${m.activeDays} active days in the last 12 months">
+  return `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${esc(name)} GitHub stats — rank ${esc(g.letter)} (github-readme-stats formula); ${m.contributions >= ACTIVITY_BENCHMARK.minContributions ? "activity top 0.2 percent of GitHub accounts by contributions; " : ""}${fmtFull(m.contributions)} contributions, ${m.activeDays} active days in the last 12 months">
   <style>
     text { font-family: 'Segoe UI', Ubuntu, system-ui, sans-serif; }
     .title { font: 700 20px 'Segoe UI', system-ui, sans-serif; fill: ${ACCENT}; }

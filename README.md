@@ -322,7 +322,7 @@ Numbers from my own [Langfuse tracing](https://github.com/kaiser-data/claude-cod
 <img src="https://komarev.com/ghpvc/?username=kaiser-data&label=Profile+views&color=00ff88&style=for-the-badge&labelColor=0d1117" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/kaiser-data?style=for-the-badge&logo=github&label=Followers&color=00ff88&labelColor=0d1117" alt="Followers" />
 <img src="https://img.shields.io/badge/Public_Repos-141-00ff88?style=for-the-badge&logo=github&labelColor=0d1117" alt="141 public repos" />
-<img src="https://img.shields.io/badge/Contributions_(12mo)-4,200+_·_top_1%25-00ff88?style=for-the-badge&logo=github&labelColor=0d1117" alt="4,200+ contributions in the last 12 months, top 1% of GitHub accounts" />
+<img src="https://img.shields.io/badge/Contributions_(12mo)-4,500+_·_top_0.2%25-00ff88?style=for-the-badge&logo=github&labelColor=0d1117" alt="4,500+ contributions in the last 12 months, top 0.2% of GitHub accounts" />
 
 <br/><br/>
 
@@ -363,7 +363,7 @@ The rank uses the formula from [github-readme-stats](https://github.com/anuragha
 
 Levels by percentile: **S** ≤ 1 · **A+** ≤ 12.5 · **A** ≤ 25 · **A-** ≤ 37.5 · **B+** ≤ 50 · **B** ≤ 62.5 · **B-** ≤ 75 · **C+** ≤ 87.5 · **C** otherwise.
 
-**What the letter does not measure:** its "percentile" compares inputs against fixed medians, not against real users, and stars carry a third of the weight, so the letter follows stars more than activity. For a measured comparison, 400 random GitHub accounts were sampled (Nov 2026): none had as many contributions in the last 12 months as this profile, which puts it in the **top 1 %** at 95 % confidence.
+**What the letter does not measure:** its "percentile" compares inputs against fixed medians, not against real users, and stars carry a third of the weight, so the letter follows stars more than activity. For a measured comparison, 41,263 random GitHub accounts were sampled (Dec 2026): 41 had as many contributions in the last 12 months as this profile, which puts it in the **top 0.2 %** at 95 % confidence. Most accounts are inactive; among those with at least one contribution in that time it is in the **top 0.5 %**. This counts contributions only, private ones included where the owner shows them, and says nothing about quality.
 
 </details>
 
