@@ -1,24 +1,24 @@
 {
  "name": "Martin Kaiser",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "metrics": {
-  "commits": 2468,
-  "privateContribs": 1758,
-  "contributions": 4677,
+  "commits": 2473,
+  "privateContribs": 1760,
+  "contributions": 4689,
   "issues": 64,
-  "mergedPRs": 324,
-  "prs": 348,
+  "mergedPRs": 329,
+  "prs": 353,
   "issuesAllTime": 64,
   "reviews": 3,
-  "starsAll": 107,
-  "mergedAllTime": 332,
+  "starsAll": 106,
+  "mergedAllTime": 337,
   "contributedTo": 19,
-  "followers": 165,
+  "followers": 164,
   "repos": 112,
-  "stars": 107,
-  "activeDays": 290,
+  "stars": 106,
+  "activeDays": 291,
   "longest": 68,
-  "last30": 530,
+  "last30": 539,
   "best": {
    "date": "2026-08-17",
    "contributionCount": 140
@@ -72,17 +72,17 @@
   "parts": [
    {
     "key": "Commits",
-    "detail": "2,468 · median 250",
-    "s": 0.9989328342391592,
+    "detail": "2,473 · median 250",
+    "s": 0.9989475262255433,
     "w": 2,
-    "pts": 1.9978656684783185
+    "pts": 1.9978950524510866
    },
    {
     "key": "Pull requests",
-    "detail": "348 · median 50",
-    "s": 0.9919678607292495,
+    "detail": "353 · median 50",
+    "s": 0.9925057490677713,
     "w": 3,
-    "pts": 2.9759035821877484
+    "pts": 2.977517247203314
    },
    {
     "key": "Issues",
@@ -100,20 +100,20 @@
    },
    {
     "key": "Stars",
-    "detail": "107 · median 50",
-    "s": 0.6815286624203821,
+    "detail": "106 · median 50",
+    "s": 0.6794871794871795,
     "w": 4,
-    "pts": 2.7261146496815285
+    "pts": 2.717948717948718
    },
    {
     "key": "Followers",
-    "detail": "165 · median 10",
-    "s": 0.9428571428571428,
+    "detail": "164 · median 10",
+    "s": 0.9425287356321839,
     "w": 1,
-    "pts": 0.9428571428571428
+    "pts": 0.9425287356321839
    }
   ],
-  "percentile": 15.66989906932913,
+  "percentile": 15.726993152407742,
   "total": 84,
   "letter": "A"
  },
@@ -1585,6 +1585,10 @@
   {
    "date": "2026-12-29",
    "contributionCount": 1
+  },
+  {
+   "date": "2026-12-30",
+   "contributionCount": 12
   }
  ]
 }
