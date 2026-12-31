@@ -17,6 +17,9 @@
 <a href="https://www.martin-kaiser-ai.de">
   <img src="https://img.shields.io/badge/Portfolio-00FF88?style=for-the-badge&logo=googlechrome&logoColor=0d1117&labelColor=0d1117" alt="Portfolio website" />
 </a>
+<a href="https://www.k4is3r.dev">
+  <img src="https://img.shields.io/badge/k4is3r.dev-00FF88?style=for-the-badge&logo=gnometerminal&logoColor=0d1117&labelColor=0d1117" alt="Developer site: k4is3r.dev" />
+</a>
 <a href="https://kaiser-data-ai.de">
   <img src="https://img.shields.io/badge/Kaiser_Data_%26_AI-kaiser--data--ai.de-FFFFFF?style=for-the-badge&logo=googlechrome&logoColor=0d1117&labelColor=0d1117" alt="Consulting: kaiser-data-ai.de" />
 </a>
